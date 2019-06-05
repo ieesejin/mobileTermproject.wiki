@@ -1,10 +1,10 @@
 ![](https://lh3.googleusercontent.com/EFLfCMMjMj-LKY2uFBULS41a9V3vH5HtoeUo_m-BbVuz7i5_kQoE30bf4ipMsrvhBg=s180-rw)
-
+<br>
 1. Introduction
-<br>This application was developed for the Gachon University Software Department mobile programming term project.
+<br><br>This application was developed for the Gachon University Software Department mobile programming term project.
 
 2. About 'Black Carpet - Screensaver
-<br>'Black Carpet' is a screen saver application targeted primarily at people who listen to songs on YouTube or the Internet, or turn on mobile game auto-hunting. A simple operation can make the screen dark or invisible, which can help with display burn-in and battery conservation. Unlock options can be done by double-tapping and dragging the screen. Dragging the screen will lower the opacity and allow you to see the running application. 'Black Carpet' looks like a dark screen, but it runs in the background, so applications running do not turn off.
+<br><br>'Black Carpet' is a screen saver application targeted primarily at people who listen to songs on YouTube or the Internet, or turn on mobile game auto-hunting. A simple operation can make the screen dark or invisible, which can help with display burn-in and battery conservation. Unlock options can be done by double-tapping and dragging the screen. Dragging the screen will lower the opacity and allow you to see the running application. 'Black Carpet' looks like a dark screen, but it runs in the background, so applications running do not turn off.
 
 ![](https://lh3.googleusercontent.com/Vmj2km5kc8bxXTcjy6AzTsGGbxg5Br2G5-F1w6ofDRuizltCOB-ZSHxCuZiFlQmOtnli=w720-h310-rw)
 ![](https://lh3.googleusercontent.com/smfTPop0bESOjBMHO_jDWvuWOnD3sMAPfKaP7pGV0DW3WWSVmB8u-1RgEIN3TfP0x7-c=w720-h310-rw)
@@ -12,14 +12,14 @@
 ![](https://lh3.googleusercontent.com/0KWgdiqIHuzissaLkGIJc9hA3tWNUJCrfnPnVaPzMFLZtCHk945F4nJCKESJy8PqwNE=w720-h310-rw)
 
 3. Technology
-* Splash
+* Splash<br>
 
-* View pager
+* View pager<br>
 
 
-* Notification
+* Notification<br>
 It is a function to display a notification on the status bar of the smartphone.
 
-* Overlay
+* Overlay<br>
 The ability to run Android services in the background at the top of the screen.
 
