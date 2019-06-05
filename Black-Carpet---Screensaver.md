@@ -1,4 +1,5 @@
-![](https://lh3.googleusercontent.com/EFLfCMMjMj-LKY2uFBULS41a9V3vH5HtoeUo_m-BbVuz7i5_kQoE30bf4ipMsrvhBg=s180-rw) ### Black Carpet - Screensaver
+![](https://lh3.googleusercontent.com/EFLfCMMjMj-LKY2uFBULS41a9V3vH5HtoeUo_m-BbVuz7i5_kQoE30bf4ipMsrvhBg=s180-rw)
+
 1. Introduction
 This application was developed for the Gachon University Software Department mobile programming term project.
 
@@ -15,8 +16,10 @@ This application was developed for the Gachon University Software Department mob
 
 * View pager
 
+
 * Notification
+It is a function to display a notification on the status bar of the smartphone.
 
 * Overlay
-
+The ability to run Android services in the background at the top of the screen.
 
