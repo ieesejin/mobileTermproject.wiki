@@ -1,3 +1,4 @@
+![](https://lh3.googleusercontent.com/EFLfCMMjMj-LKY2uFBULS41a9V3vH5HtoeUo_m-BbVuz7i5_kQoE30bf4ipMsrvhBg=s180-rw) ### Black Carpet - Screensaver
 1. Introduction
 This application was developed for the Gachon University Software Department mobile programming term project.
 
@@ -8,3 +9,14 @@ This application was developed for the Gachon University Software Department mob
 ![](https://lh3.googleusercontent.com/smfTPop0bESOjBMHO_jDWvuWOnD3sMAPfKaP7pGV0DW3WWSVmB8u-1RgEIN3TfP0x7-c=w720-h310-rw)
 ![](https://lh3.googleusercontent.com/Hwapoe_tSgb_d2PbX8RkiWSnPf6Wj4fHiLWJlKqdm4vy7_G5svXa5w-CQoxiwDdnWmwi=w720-h310-rw)
 ![](https://lh3.googleusercontent.com/0KWgdiqIHuzissaLkGIJc9hA3tWNUJCrfnPnVaPzMFLZtCHk945F4nJCKESJy8PqwNE=w720-h310-rw)
+
+3. Technology
+* Splash
+
+* View pager
+
+* Notification
+
+* Overlay
+
+
