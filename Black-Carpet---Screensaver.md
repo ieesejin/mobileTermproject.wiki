@@ -24,8 +24,11 @@ GitHub (Circleindicator)
 https://github.com/ongakuer/CircleIndicator
 
 * Notification<br>
-It is a function to display a notification on the status bar of the smartphone.
+It is a function to display a notification on the status bar of the smartphone.<br>
+Since the notification does not provide a separate click event, the service is loaded in the PendingIntent to execute the service and the service is executed when the notification is pressed.
 
 * Overlay<br>
-The ability to run Android services in the background at the top of the screen.
+The ability to run Android services in the background at the top of the screen.<br>
+Since opening an overlay in Android system security is a sensitive part of security, Permission is required to use an overlay.<br> It uses the background service but implements the overlay function using the window manager to be located at the top of the screen.
+
 
