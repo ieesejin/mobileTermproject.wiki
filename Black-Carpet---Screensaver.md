@@ -14,6 +14,7 @@
 3. Technology
 * Splash<br>
 We made a loading screen using the splash activity so that the screen would jump naturally when user launched the app.
+When user launch the app at the first time, the splash
 * View pager<br>
 View pager + fragment
 Slide screen sideways and show three guidelines for using fragment about this app.
