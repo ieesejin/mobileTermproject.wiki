@@ -15,8 +15,9 @@
 * Splash<br>
 We made a loading screen using the splash activity so that the screen would jump naturally when user launched the app.
 * View pager<br>
-
-
+We tried to make view pager custom but it did not come out clearly, so We referenced open source.
+GitHub (Circleindicator)
+https://github.com/ongakuer/CircleIndicator
 * Notification<br>
 It is a function to display a notification on the status bar of the smartphone.
 
