@@ -13,7 +13,7 @@
 
 3. Technology
 * Splash<br>
-
+We made a loading screen using the splash activity so that the screen would jump naturally when user launched the app.
 * View pager<br>
 
 
